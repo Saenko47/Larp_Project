@@ -16,5 +16,6 @@
         public List<Comment> Comments {get;set;} =  new List<Comment>();   
         public List<ResourcesOfPerson> Resources { get; set; } = new List<ResourcesOfPerson>();
 
+
     }
 }
