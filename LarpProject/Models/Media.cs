@@ -12,6 +12,7 @@ namespace LarpProject.Models
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
         public DateTime? UpdatedAt { get; set; } = null;
         public DateTime DateOfPublishing { get; set; } = DateTime.UtcNow;
+        public float UsersRating { get; set; } = 0; 
 
         public List<MediaRating> Ratings {get;set;} = new List<MediaRating>();
         public List<MediaTag> Tags {get;set;} = new List<MediaTag>();

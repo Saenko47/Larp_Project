@@ -1,4 +1,9 @@
 
+using LarpProject.Data;
+using LarpProject.Interfaces;
+using LarpProject.Repositorys;
+using Microsoft.EntityFrameworkCore;
+
 namespace LarpProject
 {
     public class Program
@@ -11,7 +16,12 @@ namespace LarpProject
 
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+            builder.Services.AddDbContext<ApplicationDBContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
             builder.Services.AddOpenApi();
+            builder.Services.AddScoped(typeof(IMediaRepository), typeof(MediaRepository));
+
+
 
             var app = builder.Build();
 
