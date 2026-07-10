@@ -1,5 +1,9 @@
-﻿namespace LarpProject.Models
+﻿using LarpProject.Interfaces;
+using Microsoft.EntityFrameworkCore;
+
+namespace LarpProject.Models
 {
+    [PrimaryKey(nameof(Id))]
     public class Person
     {
         public int Id { get; set; }

@@ -34,18 +34,32 @@
             KinoPoisk = 4
         }
 
-        public enum PersonResourceType
-        {
-            Avatar = 1,
-            ProfileBanner = 2,
-            ProfileBackground = 3
-        }
-
+       
         public enum MediaResourceType
         {
             Poster = 1,
             HorizontalBanner = 2,
             Screenshot = 3
+        }
+        public enum ResourceSourceType 
+        { 
+        Person = 1,
+        Media
+        }
+
+        public enum ResourceFormat
+        {
+            jpg,
+            jpeg,
+            png,
+            gif,
+            webp,
+            bmp,
+            tiff,
+            svg,
+            avif,
+            heic,
+            ico
         }
     }
 }

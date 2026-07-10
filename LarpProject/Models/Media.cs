@@ -1,8 +1,11 @@
-﻿using System.Runtime.CompilerServices;
+﻿using LarpProject.Interfaces;
+using Microsoft.EntityFrameworkCore;
+using System.Runtime.CompilerServices;
 using static LarpProject.Tools.Enums;
 
 namespace LarpProject.Models
 {
+    [PrimaryKey(nameof(Id))]
     public class Media
     {
         public int Id { get; set; }

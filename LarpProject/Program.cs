@@ -20,6 +20,7 @@ namespace LarpProject
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
             builder.Services.AddOpenApi();
             builder.Services.AddScoped(typeof(IMediaRepository), typeof(MediaRepository));
+            builder.Services.AddScoped(typeof(ITagRepository), typeof(TagRepository));
 
 
 

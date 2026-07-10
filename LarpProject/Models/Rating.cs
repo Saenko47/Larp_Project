@@ -1,7 +1,9 @@
-﻿using static LarpProject.Tools.Enums;
+﻿using Microsoft.EntityFrameworkCore;
+using static LarpProject.Tools.Enums;
 
 namespace LarpProject.Models
 {
+    [PrimaryKey(nameof(Id))]
     public class Rating
     {
         public int Id { get; set; }

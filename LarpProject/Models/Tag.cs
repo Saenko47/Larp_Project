@@ -1,5 +1,8 @@
-﻿namespace LarpProject.Models
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace LarpProject.Models
 {
+    [PrimaryKey(nameof(Id))]
     public class Tag
     {
         public int Id { get; set; }

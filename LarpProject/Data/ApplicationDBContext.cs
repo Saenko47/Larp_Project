@@ -27,6 +27,10 @@ namespace LarpProject.Data
         {
             base.OnModelCreating(modelBuilder);
 
+            modelBuilder.Entity<Media>()
+        .HasIndex(m => m.Name)
+        .IsUnique();
+
             modelBuilder.Entity<MediaTag>(entity =>
             {
                 entity.HasOne(e => e.Media)

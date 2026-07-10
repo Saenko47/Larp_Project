@@ -1,7 +1,10 @@
-﻿using static LarpProject.Tools.Enums;
+﻿using LarpProject.Interfaces;
+using Microsoft.EntityFrameworkCore;
+using static LarpProject.Tools.Enums;
 
 namespace LarpProject.Models
 {
+    [PrimaryKey(nameof(Id))]
     public class ResourcesOfMedia
     {
         public int Id { get; set; }
